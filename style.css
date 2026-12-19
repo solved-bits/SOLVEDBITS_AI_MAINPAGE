@@ -26,7 +26,7 @@ body {
 
 .Welcome {
     
-    height: 100vh;
+    height: 70vh;
     min-height: 100vh;
     width: 100%;
 
@@ -63,11 +63,12 @@ body {
 
 .SolvedBits {
   width: 100%;
-  text-align: center;
+  text-align: left;
   font-size: 9vw;
 
-  margin: 0;
   margin-top: auto;
+  margin-bottom: auto;
+  margin-left: 3vw;
   font-family: 'Paperozi-title';
 
   transform: scaleY(0.9);
@@ -106,6 +107,25 @@ body {
     font-family: 'Paperozi-title';
 
 }
+.names{
+    width: 100%;
+  text-align: left;
+  font-size: 3vw;
+
+  margin-top: auto;
+  margin-bottom: auto;
+  font-family: 'Paperozi-letter';
+
+  transform: scaleY(0.9);
+  transform-origin: bottom;
+  
+  /* 자연스러운 줄바꿈 핵심 설정 */
+  word-break: keep-all;       /* 어절 단위로 깔끔하게 줄바꿈 */
+  overflow-wrap: anywhere;    /* flex 자식 요소에서도 넘침 없이 안전하게 줄바꿈 */
+  text-wrap: balance;         /* 여러 줄이 될 때 각 줄의 길이를 균형 있게 맞춤 */
+  
+  line-height: 0.95;          /* 0.85는 줄바꿈 시 위아래 글자가 겹칠 수 있어 소폭 상향 추천 */
+}
 .bottom-links{
     margin: auto 2vw auto 0;
     font-family: 'Paperozi-letter';
@@ -137,14 +157,13 @@ body::-webkit-scrollbar {
     background-image: url(/images/mobile.png);
   }
   .SolvedBits {
-    font-size: 25vw;
+    font-size: 23vw;
     margin-bottom: auto;
     line-height: 1.5;
      word-break:keep-all;       /* 어절 단위로 깔끔하게 줄바꿈 */
   }
-  .add{
-    display: flex;
-    font-size: 9vw;
+  .names{
+    display: none;
   }
 }
 
