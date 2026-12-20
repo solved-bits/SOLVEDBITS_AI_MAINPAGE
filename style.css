@@ -86,6 +86,7 @@ body {
 
 
 .bottom_bar{
+     background-color: rgba(255, 255, 255, 0.165);
     backdrop-filter: blur(2px);
     height: 20vh;
     display: flex;
@@ -93,7 +94,7 @@ body {
 }
 .bottoms{
     margin: auto 2vw auto auto;
-    
+   
     font-family: 'Paperozi-letter';
     color: #000000;
     text-decoration: none;
